@@ -1,6 +1,6 @@
 # Orthogonal or Not? UAV Swarm Formation Design for Embodied Edge Collaboration
 
-Companion code and simulation results for the ISCAS 2027 paper by Jun Wu, Yang Yang, Cheng Zhan, Weiwei Jiang, Liang Liu, Xianlong Jiao, and Songtao Guo. [Download the paper PDF](paper/ISCAS-2027.pdf).
+Code and simulation results for the ISCAS 2027 paper. [Read the paper (PDF)](paper/ISCAS-2027.pdf).
 
 The experiments study how UAV formation geometry affects the delivery of a common downlink update and private uplink and downlink payloads. At a 10 ms radio budget and 1 MHz bandwidth, the equal-spacing baseline supports 4.137 kbit per UAV per direction, below the 5 kbit demand. All five nonuniform search runs meet both the 5 kbit private demand and the 6 kbit common demand. The best run supports 5.431 kbit per UAV per direction. [Saved budget results](results/communication_budget_K5/summary.csv).
 
