@@ -53,3 +53,7 @@ To recompute the underlying data for Figure 1 and Table II, run `python -B -m ex
 The Table I [summary CSV](results/data/experiment_summary.csv) includes the archived equal-spacing baselines. The budget command recomputes the equal-spacing baseline for the five-UAV case. The differential-evolution ablation is reported in the paper, with no standalone runner in the release.
 
 The supplementary beampattern uses `python -B -m experiments.multicast_beampattern_K5.plot_beampattern`. Earlier plots can be redrawn with `python -B -m experiments.plot_figures` and `python -B -m experiments.plot_performance_budget`.
+
+## License
+
+The simulation code is licensed under the [MIT License](LICENSE). The [paper PDF](paper/ISCAS-2027.pdf) retains its original copyright and publication terms.
